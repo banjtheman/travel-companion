@@ -1,0 +1,19 @@
+{
+  "name": "travel-companion",
+  "version": "1.0.0",
+  "description": "AI Travel Assistant with real-time browser integrations",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": ["travel", "trip", "itinerary", "expedia", "instagram"],
+  "license": "MIT",
+  "dependencies": {
+    "openclaw": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.0.0"
+  }
+}
